@@ -1,0 +1,6 @@
+{
+  "name": "ViralPulse",
+  "description": "AI-powered short-form trend discovery and SEO intelligence engine for YouTube Shorts and Instagram Reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
